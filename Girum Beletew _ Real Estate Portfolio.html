@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Girum Beletew | Real Estate Sales, Addis Ababa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f1b2d;--ink2:#1c2b44;--brass:#b8923f;--brass-d:#8a6a22;--bg:#f3f1ed;--card:#fff;--text:#1d2735;--mute:#5b6676;--line:#d9d5cc;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1422;--card:#14223a;--text:#e8e6e0;--mute:#9aa6b8;--line:#2a3a56;--brass:#d2ac57;color-scheme:dark}}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.65 Manrope,system-ui,sans-serif}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--ink);color:#fff}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+nav b{font:600 22px "Cormorant Garamond",serif;letter-spacing:.5px}
+nav div{display:flex;gap:18px;font-size:14px}
+nav a{text-decoration:none;opacity:.85}
+.hero{background:linear-gradient(160deg,var(--ink) 0%,var(--ink2) 100%);color:#fff;padding:72px 0 80px}
+.hero h1{font-size:clamp(44px,9vw,84px);font-weight:600;max-width:12ch}
+.hero p{max-width:52ch;color:#cfd6e2;font-size:18px;margin:20px 0 28px}
+.btn{display:inline-block;padding:13px 24px;border-radius:2px;background:var(--brass);color:#14100a;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:700 15px Manrope,sans-serif}
+.btn.o{background:none;color:#fff;border:1px solid #ffffff66;margin-left:8px}
+.facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:44px;border-top:1px solid #ffffff2e;padding-top:22px;color:#cfd6e2;font-size:14px}
+.facts b{display:block;color:#fff;font:600 28px "Cormorant Garamond",serif}
+section{padding:64px 0}
+h2{font-size:clamp(32px,5vw,46px);font-weight:600;margin-bottom:14px}
+.lead{max-width:62ch;color:var(--mute)}
+.grid{display:grid;gap:16px;margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);padding:22px}
+.card h3{font-size:24px;margin-bottom:6px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.alt{background:var(--card);border-block:1px solid var(--line)}
+.alt .card{background:var(--bg)}
+.tabs{display:flex;gap:8px;margin:24px 0 16px;flex-wrap:wrap}
+.tab{padding:10px 18px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer;font:700 14px Manrope,sans-serif}
+.tab[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.room{display:grid;gap:16px;grid-template-columns:1.4fr 1fr}
+@media(max-width:760px){.room{grid-template-columns:1fr}.btn.o{margin:10px 0 0}}
+.plan{background:var(--card);border:1px solid var(--line);padding:14px}
+.lots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.lot{aspect-ratio:1.2;border:1px solid var(--line);background:var(--bg);color:var(--text);cursor:pointer;font:700 14px Manrope,sans-serif;position:relative}
+.lot::after{content:"";position:absolute;right:6px;top:6px;width:9px;height:9px;border-radius:50%;background:#3d8b5a}
+.lot[data-s=Reserved]::after{background:var(--brass)}
+.lot[data-s=Sold]::after{background:#b24a4a}
+.lot[aria-pressed=true]{outline:3px solid var(--brass)}
+.road{height:26px;margin:8px 0;background:repeating-linear-gradient(90deg,var(--line) 0 18px,transparent 18px 30px);opacity:.8}
+.info{background:var(--ink);color:#fff;padding:22px}
+.info h3{font-size:30px;color:#fff}
+.info dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:16px 0;color:#cfd6e2;font-size:15px}
+.info dt{color:var(--brass)}
+.key{display:flex;gap:16px;font-size:13px;color:var(--mute);margin-top:10px;flex-wrap:wrap}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+footer{background:var(--ink);color:#cfd6e2;padding:56px 0 40px}
+footer h2{color:#fff}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Girum Beletew</b><div><a href="#about">About</a><a href="#why">Why me</a><a href="#siteroom">Site room</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="hero"><div class="wrap">
+<h1>Find the right property in Addis Ababa.</h1>
+<p>I’m Girum Beletew, a real estate sales professional. I bring an engineer’s eye for quality and a clear, honest way of working with every client.</p>
+<a class="btn" href="#siteroom">Visit the site room</a><a class="btn o" href="#contact">Talk to me</a>
+<div class="facts"><div><b>6+ years</b>leading teams and standards</div><div><b>2025</b>Outstanding Employee of the Year</div><div><b>BSc</b>Electrical and Computer Engineering</div></div>
+</div></header>
+
+<section id="about"><div class="wrap">
+<h2>My story</h2>
+<p class="lead">I studied Electrical and Computer Engineering at Hawassa University and spent my career in quality control and quality assurance, checking that what is built matches what was promised. I now bring that same discipline to real estate. I listen to what you need, show you properties that fit, and follow through until the keys are in your hand.</p>
+<p class="note">[Replace this paragraph with your own story and add your photo.]</p>
+</div></section>
+
+<section id="why" class="alt"><div class="wrap">
+<h2>Why clients work with me</h2>
+<div class="grid">
+<div class="card"><h3>Quality you can trust</h3><p>Trained as a quality auditor, I look at construction, finishing and documents the way a professional inspector would.</p></div>
+<div class="card"><h3>Understanding your needs</h3><p>I identify what you require, then match it with the right property and the right terms.</p></div>
+<div class="card"><h3>Negotiation that works</h3><p>Practical agreements with customers, suppliers and teams, reached with respect on both sides.</p></div>
+<div class="card"><h3>Follow-through</h3><p>Target-driven and disciplined: I track every step and keep you informed after the sale too.</p></div>
+</div>
+<div class="grid">
+<div class="card"><h3>Factory Certified Quality Auditor</h3><p>Credential awarded by PVH (2022) after years of strict international compliance work.</p></div>
+<div class="card"><h3>Outstanding Employee of the Year 2025</h3><p>Toyo Solar Manufacturing, with a selected professional visit to Vietnam.</p></div>
+<div class="card"><h3>Trainer and team leader</h3><p>I have designed training and coaching programs and presented reports to top management.</p></div>
+</div>
+</div></section>
+
+<section id="siteroom"><div class="wrap">
+<h2>Site room</h2>
+<p class="lead">Explore the sites I am selling. Choose a site, then select a unit to see its details and availability.</p>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="room">
+<div class="plan"><div class="lots" id="lotsA"></div><div class="road" aria-hidden="true"></div><div class="lots" id="lotsB"></div>
+<div class="key"><span>● Available</span><span>● Reserved</span><span>● Sold</span></div></div>
+<div class="info" id="info" aria-live="polite"></div>
+</div>
+<p class="note">Sample data. Send me your real site names, plans, photos and prices and I will replace it.</p>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+<h2>Let’s talk</h2>
+<p>Tell me what you are looking for and I will reply with options.</p>
+<p><a href="tel:+251925892222">+251 925 892 222</a><br><a href="mailto:girumetalemb@gmail.com">girumetalemb@gmail.com</a><br>Addis Ababa, Ethiopia</p>
+<p style="font-size:13px;opacity:.7">© 2026 Girum Beletew</p>
+</div></footer>
+
+<script>
+var SITES=[
+{name:"Site 1: Bole Residences",unit:"Apartment",loc:"Bole, Addis Ababa",rows:8,sizes:[85,110,140,170]},
+{name:"Site 2: Summit Villas",unit:"Villa",loc:"Summit, Addis Ababa",rows:8,sizes:[200,250,300,350]}
+];
+var STAT=["Available","Available","Reserved","Available","Sold","Available","Available","Reserved"];
+var cur=0,sel=null;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function tabs(){var t=document.getElementById("tabs");t.innerHTML="";SITES.forEach(function(s,i){var b=document.createElement("button");b.className="tab";b.setAttribute("role","tab");b.setAttribute("aria-selected",i===cur);b.textContent=s.name;b.onclick=function(){cur=i;sel=null;render()};t.appendChild(b)})}
+function render(){tabs();var s=SITES[cur];["lotsA","lotsB"].forEach(function(id,k){var c=document.getElementById(id);c.innerHTML="";for(var i=0;i<4;i++){var n=k*4+i;var b=document.createElement("button");b.className="lot";b.textContent=(s.unit==="Villa"?"V":"A")+(n+1);b.dataset.s=STAT[(n+cur*3)%8];b.setAttribute("aria-label",s.unit+" "+(n+1)+", "+b.dataset.s);b.setAttribute("aria-pressed",sel===n);b.onclick=function(){sel=n;render()};c.appendChild(b)}});info()}
+function info(){var s=SITES[cur],el=document.getElementById("info");
+if(sel===null){el.innerHTML="<h3>"+esc(s.name)+"</h3><dl><dt>Location</dt><dd>"+esc(s.loc)+"</dd><dt>Type</dt><dd>"+esc(s.unit)+"s</dd></dl><p>Select a unit to see its details.</p>";return}
+var st=STAT[(sel+cur*3)%8],sz=s.sizes[sel%4];
+el.innerHTML="<h3>"+esc(s.unit)+" "+(sel+1)+"</h3><dl><dt>Site</dt><dd>"+esc(s.name)+"</dd><dt>Size</dt><dd>"+sz+" m²</dd><dt>Status</dt><dd>"+st+"</dd></dl><a class=\"btn\" href=\"tel:+251925892222\">Ask about this unit</a>"}
+render();
+</script>
+</body>
+</html>
